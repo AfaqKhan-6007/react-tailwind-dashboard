@@ -1,0 +1,12 @@
+{
+  "users": [
+    { "id": 1, "name": "Alice Johnson", "role": "Admin", "status": "Active" },
+    { "id": 2, "name": "Bob Smith", "role": "User", "status": "Inactive" },
+    { "id": 3, "name": "Clara Davis", "role": "Manager", "status": "Active" }
+  ],
+  "cards": [
+    { "id": 1, "title": "Users", "value": "230" },
+    { "id": 2, "title": "Active Sessions", "value": "58" },
+    { "id": 3, "title": "Revenue", "value": "$12,340" }
+  ]
+}
